@@ -4,5 +4,5 @@ const port = process.env.PORT || 5000;
 
 app.use(express.static("frontend"));
 app.listen(port,function(){
-    console.log("Server is running on : https://localhost:"+port);
+    console.log("Server is running on : http://localhost:"+port);
 })

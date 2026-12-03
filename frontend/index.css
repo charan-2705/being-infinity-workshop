@@ -4,7 +4,7 @@ h1 {
 
 body{
     text-align: center;
-    background-color: rgb(142, 140, 139);
+    background-color: rgb(195, 184, 162);
 }
 .card{
     border-style: solid;
@@ -16,6 +16,7 @@ body{
     text-align: center;
     margin-left: auto;
     margin-right: auto;
+    background-color: white;
 }
 
 .card img{
@@ -27,9 +28,13 @@ body{
     margin-bottom: 15px;
     width: 75%;
     border-radius: 15px;
+    border-color: black;
+    border-width: 2px;
+    color: blackdss;
+    background-color: white
 }
 
 .card button:hover{
-    background-color: rgb(136, 152, 140);
+    background-color: rgb(197, 165, 132);
     cursor: pointer;
 }
